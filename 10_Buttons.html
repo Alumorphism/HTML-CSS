@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>BUTTON</title>
+    </head>
+
+    <body>
+        <a onclick="doSomething2()" href="5_Audio+Video.html" target="_blank">
+        <button style="font-size: 25px; background-color: gray; color:lightblue; border-radius: 20px;">
+            Click Me
+        </button>
+        </a>
+        
+        <br><br>
+
+        <button onclick="doSomething()" style="font-size: 25px; background-color: gray; color:lightblue; border-radius: 20px;">
+            Don't Click Me
+        </button>
+
+        <p id="chaos">Nice weather :P</p>
+        <script>
+            function doSomething(){
+                document.getElementById("chaos").innerHTML = "Why tf u click through :(";
+            }
+            function doSomething2(){
+                document.getElementById("chaos").innerHTML="Thanks for clicking";
+            }
+        </script>
+    </body>
+</html>
