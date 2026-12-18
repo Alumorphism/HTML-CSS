@@ -1,0 +1,52 @@
+button{
+    background-color: rgba(243, 126, 1, 0.77);
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+}
+button:hover{
+    font-size: 1em;
+}
+a:link{
+    color:rgb(0, 208, 255);
+}
+a:visited{
+    color:rgb(158, 158, 158);
+}
+a:hover{
+    color:rgb(162, 1, 1);
+}
+a:active{
+    color:rgb(255, 128, 0);
+    font-size: 1.1em;
+}
+
+li:hover{
+    background-color:yellow;
+}
+li:not(:hover){
+    background-color:rgba(97, 97, 97, 0.165);
+}
+li:nth-child(3n+1){ 
+    /*
+        1,2,3,odd, even, 3n(3,6,9,....), any formula
+        Its a variable in here
+    */
+    background-color: rgb(255, 91, 91);
+}
+
+#greeting p{
+    background-color: bisque;
+    padding:10px;
+    display: none;
+}
+#greeting:hover p{
+    display:block
+}
+
+/*  
+For 25
+Hover -> ক্লিক না করে মাউস বা কার্সার কোনো কিছুর ওপর ধরে রাখা
+Active -> কোনো লিংকে ক্লিক করে ধরে রাখা অবস্থার স্টাইল
+প্যাডিং (Padding): কনটেন্টের চারপাশের ভেতরের ফাঁকা জায়গা (এতে এলিমেন্টের ব্যাকগ্রাউন্ড কালার দেখা যায়)।
+*/ 

@@ -1,0 +1,47 @@
+
+#box1{
+    width: 100px;
+    height: 100px;
+    background-color: rgba(5, 5, 131, 0.77);
+    position: relative;
+    top: 100px;
+    left: 100px;
+}
+
+
+#box2{
+    width: 100px;
+    height: 100px;
+    background-color: rgba(0, 255, 234, 0.423);
+    position: fixed;
+    right: 20px;
+    bottom: 40px;
+}
+#box3{
+    width: 50px;
+    height: 50px;
+    background-color: rgba(46, 183, 11, 0.423);
+    position: absolute;
+    top: 25px;
+    left: 25px;
+}
+#box4{
+    width: 100px;
+    height: 100px;
+    background-color: rgba(250, 0, 250, 0.423);
+    position: sticky;
+    top: 20px;
+    left: 400px;
+}
+
+/*
+backwards move-> stay in place
+position: relative;
+    top: 100px;
+    left: 100px;
+
+position: fixed;
+
+
+For 22
+*/

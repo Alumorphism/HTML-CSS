@@ -1,0 +1,12 @@
+body{
+    background-image:url(../IMAGES/mars-sky-night-background.jpg);
+    background-repeat:no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+/*
+For 23
+size:cover main kamer! Choto oboshtay o valo moton full bg dekha jay web e
+*/

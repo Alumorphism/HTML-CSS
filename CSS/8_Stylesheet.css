@@ -1,0 +1,22 @@
+body{
+    margin: 0px;
+}
+.box{
+    border: 5px solid;
+    font-size: 5em;
+    height: 250px;
+    width: 250px;
+}
+#box1{
+    background-color: rgba(255, 0, 0, 0.682);
+    margin-top: 50px;
+    margin-bottom: 50px;
+    margin-left: auto;
+}
+#box2{
+    background-color: rgba(0, 0, 255, 0.719);
+    margin: auto;
+}
+/* 
+For 17 
+*/

@@ -1,0 +1,12 @@
+#container{
+    border: 2px solid;
+}
+#container > p{
+    background-color: rgba(255, 255, 0, 0.739);
+}
+#container + p{
+    background-color: rgba(255, 0, 0, 0.739);
+}
+/* 
+For 24
+*/
